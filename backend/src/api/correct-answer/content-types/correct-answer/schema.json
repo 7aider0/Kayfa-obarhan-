@@ -1,0 +1,23 @@
+{
+  "kind": "collectionType",
+  "collectionName": "correct_answers",
+  "info": {
+    "singularName": "correct-answer",
+    "pluralName": "correct-answers",
+    "displayName": "CorrectAnswer"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "zoneId": {
+      "type": "string"
+    },
+    "commande": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::commande.commande"
+    }
+  }
+}

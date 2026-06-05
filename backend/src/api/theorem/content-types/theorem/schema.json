@@ -1,0 +1,95 @@
+{
+  "kind": "collectionType",
+  "collectionName": "theorems",
+  "info": {
+    "singularName": "theorem",
+    "pluralName": "theorems",
+    "displayName": "Theorem"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "cardColor": {
+      "type": "string"
+    },
+    "icon": {
+      "type": "text"
+    },
+    "wordCount": {
+      "type": "integer",
+      "default": 0
+    },
+    "charCount": {
+      "type": "integer"
+    },
+    "publishState": {
+      "type": "enumeration",
+      "default": "Published",
+      "enum": [
+        "Published",
+        "Draft",
+        "Archived"
+      ]
+    },
+    "assignments": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::assignment.assignment"
+    },
+    "highlights": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::highlight.highlight"
+    },
+    "school_classes": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::school-class.school-class"
+    },
+    "category": {
+      "type": "enumeration",
+      "default": "Algèbre",
+      "enum": [
+        "Géométrie",
+        "Algèbre",
+        "Analyse",
+        "Probabilités",
+        "Arithmétique",
+        "Trigonométrie",
+        "Topologie"
+      ]
+    },
+    "tags": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::tag.tag"
+    },
+    "conclusion": {
+      "type": "richtext"
+    },
+    "content": {
+      "type": "richtext"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "explanationVideoURL": {
+      "type": "text"
+    }
+  }
+}

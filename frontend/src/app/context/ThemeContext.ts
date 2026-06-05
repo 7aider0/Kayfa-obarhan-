@@ -1,0 +1,14 @@
+import { createContext, useContext } from "react";
+export type Theme = "light" | "dark" | "system";
+
+type ThemeContextType = {
+  theme: Theme;
+  setTheme: (theme: Theme) => void;
+};
+
+export const ThemeContext = createContext<ThemeContextType>({
+  theme: "light",
+  setTheme: () => {},
+});
+
+export const useThemeContext = () => useContext(ThemeContext);

@@ -1,0 +1,38 @@
+{
+  "kind": "collectionType",
+  "collectionName": "user_task_progresses",
+  "info": {
+    "singularName": "user-task-progress",
+    "pluralName": "user-task-progresses",
+    "displayName": "UserTaskProgress"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "completedState": {
+      "type": "enumeration",
+      "default": "Completed",
+      "enum": [
+        "Completed",
+        "Not Started"
+      ]
+    },
+    "xpEarned": {
+      "type": "integer",
+      "default": 0
+    },
+    "user": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "plugin::users-permissions.user",
+      "inversedBy": "user_task_progresses"
+    },
+    "task": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::task.task"
+    }
+  }
+}

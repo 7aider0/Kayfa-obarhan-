@@ -1,0 +1,56 @@
+{
+  "kind": "collectionType",
+  "collectionName": "assignments",
+  "info": {
+    "singularName": "assignment",
+    "pluralName": "assignments",
+    "displayName": "Assignment"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "type": {
+      "type": "enumeration",
+      "default": "drag_drop",
+      "enum": [
+        "drag_drop"
+      ]
+    },
+    "estimatedTime": {
+      "type": "integer",
+      "default": 5
+    },
+    "dueInDays": {
+      "type": "integer"
+    },
+    "order": {
+      "type": "integer"
+    },
+    "isPublished": {
+      "type": "boolean",
+      "default": true
+    },
+    "tasks": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::task.task"
+    },
+    "difficulty": {
+      "type": "enumeration",
+      "default": "Medium",
+      "enum": [
+        "Easy",
+        "Medium",
+        "Hard"
+      ]
+    }
+  }
+}

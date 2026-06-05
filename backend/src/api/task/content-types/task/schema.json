@@ -1,0 +1,57 @@
+{
+  "kind": "collectionType",
+  "collectionName": "tasks",
+  "info": {
+    "singularName": "task",
+    "pluralName": "tasks",
+    "displayName": "Task"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "order": {
+      "type": "integer",
+      "default": 1
+    },
+    "duration": {
+      "type": "integer"
+    },
+    "XP": {
+      "type": "integer"
+    },
+    "successMessage": {
+      "type": "text"
+    },
+    "failureMessage": {
+      "type": "text"
+    },
+    "isPublished": {
+      "type": "boolean",
+      "default": true
+    },
+    "commandes": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::commande.commande"
+    },
+    "correct_answers": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::correct-answer.correct-answer"
+    },
+    "sentences": {
+      "type": "text"
+    },
+    "sentenceHeader": {
+      "type": "text"
+    },
+    "problemStatement": {
+      "type": "text"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "kind": "collectionType",
+  "collectionName": "user_theorem_progresses",
+  "info": {
+    "singularName": "user-theorem-progress",
+    "pluralName": "user-theorem-progresses",
+    "displayName": "UserTheoremProgress"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "isFavorited": {
+      "type": "boolean",
+      "default": false
+    },
+    "users_permissions_user": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "plugin::users-permissions.user"
+    },
+    "theorem": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::theorem.theorem"
+    }
+  }
+}

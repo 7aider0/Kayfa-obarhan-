@@ -1,0 +1,18 @@
+{
+  "kind": "collectionType",
+  "collectionName": "school_classes",
+  "info": {
+    "singularName": "school-class",
+    "pluralName": "school-classes",
+    "displayName": "SchoolClass"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "label": {
+      "type": "string"
+    }
+  }
+}
